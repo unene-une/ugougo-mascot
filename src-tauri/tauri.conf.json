@@ -1,0 +1,62 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "ugougo-mascot",
+  "version": "0.1.0",
+  "identifier": "com.taskbar.mascot",
+  "build": {
+    "beforeDevCommand": "npx vite --port 1422",
+    "devUrl": "http://localhost:1422",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "ugougo-mascot 設定",
+        "width": 450,
+        "height": 500,
+        "minWidth": 400,
+        "minHeight": 300,
+        "visible": true,
+        "resizable": true,
+        "transparent": false
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' asset: https://asset.localhost http://asset.localhost blob: data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com;",
+      "assetProtocol": {
+        "enable": true,
+        "scope": [
+          "**"
+        ]
+      }
+    }
+  },
+  "plugins": {
+    "fs": {}
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "resources": [
+      "help_manual.html",
+      "assets/default_character/**/*"
+    ],
+    "windows": {
+      "wix": {
+        "language": [
+          "ja-JP",
+          "en-US"
+        ]
+      }
+    }
+  }
+}

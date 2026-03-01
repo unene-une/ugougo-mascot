@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ugougo-mascot の使い方</title>
+    <style>
+        body {
+            font-family: "Segoe UI", "Meiryo", sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px 40px;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #2980b9;
+            margin-top: 30px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        h3 {
+            color: #34495e;
+            margin-top: 20px;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        .description {
+            font-size: 1.1em;
+            color: #555;
+            background: #fff;
+            padding: 15px;
+            border-left: 4px solid #3498db;
+            border-radius: 4px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        .step {
+            background-color: #fff;
+            padding: 10px 15px;
+            margin-bottom: 10px;
+            border-radius: 4px;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+            border: 1px solid #eee;
+        }
+
+        .note {
+            display: block;
+            background-color: #e8f4f8;
+            color: #0e6284;
+            padding: 8px 12px;
+            margin-top: 8px;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+
+        .setting-name {
+            font-weight: bold;
+            color: #d35400;
+        }
+
+        .rule-name {
+            font-weight: bold;
+            color: #27ae60;
+        }
+
+        .faq-item {
+            background-color: #fff;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            border: 1px solid #eee;
+        }
+
+        .question {
+            font-weight: bold;
+            color: #c0392b;
+            margin-bottom: 8px;
+        }
+
+        .question::before {
+            content: "Q. ";
+            color: #e74c3c;
+        }
+
+        .answer {
+            color: #2c3e50;
+        }
+
+        .answer::before {
+            content: "A. ";
+            font-weight: bold;
+            color: #3498db;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>ugougo-mascot の使い方</h1>
+    <div class="description">
+        ugougo-mascot は、Windowsのタスクバーに好みのキャラクターを歩かせたり遊ばせたりして癒やされるマスコットアプリです。
+    </div>
+
+    <section id="setup">
+        <h2>📥 始め方（初期設定）</h2>
+        <div class="step">1. アプリを起動すると、設定画面が開きます。</div>
+        <div class="step">2. 最初はデフォルトのキャラクターが表示されます。</div>
+        <div class="step">
+            3.
+            他のキャラクターを追加したい場合は、現在設定されている「キャラクターフォルダ」の直下に、新しいフォルダ（このフォルダ名がキャラクター名としてアプリ画面に表示されます）を作成し、その中に画像ファイルを入れてください。設定画面の「更新」ボタン（🔄）を押すと自動的に認識されてリストに追加されます。
+            <span class="note">※または、「キャラクターフォルダ」の入力欄（フォルダアイコン）をクリックし、画像が入っている別の親フォルダを直接選び直すこともできます。</span>
+        </div>
+    </section>
+
+    <section id="basic_usage">
+        <h2>💻 基本的な使い方</h2>
+
+        <h3>1. マスコットを呼び出す</h3>
+        <p>設定画面下部の「キャラクターリスト」から、好きなキャラクターの横にある【▶ 起動】ボタンをクリックしてください。タスクバーの上にマスコットが現れて動き出します。※複数の同じマスコットを同時に呼び出すことも可能です。
+        </p>
+
+        <h3>2. マスコットを終了する</h3>
+        <p>マスコット自身の画像を右クリックすると、そのマスコットだけを消す（終了する）ことができます。</p>
+
+        <h3>3. アプリを終了する</h3>
+        <p>設定画面の右上にある【電源アイコン】を押すと、すべてのマスコットが消え、アプリ全体が完全に終了します。</p>
+    </section>
+
+    <section id="settings">
+        <h2>⚙️ 各種設定（設定画面）</h2>
+        <p>設定項目の数値を変更すると、次に呼び出すマスコットから設定が反映されます。</p>
+
+        <ul>
+            <li><span class="setting-name">アニメーションFPS (1〜60)</span><br>マスコットの動く速さ（滑らかさ）を調整します。数値が大きいほど素早く動きます。（推奨: 3〜10）
+            </li>
+            <li><span class="setting-name">表示倍率 (1〜10x)</span><br>マスコットの大きさを設定します。画像が小さすぎる場合は倍率を上げ、大きすぎる場合は下げてください。</li>
+            <li><span class="setting-name">投げる確率
+                    (0〜100%)</span><br>マスコットがアイテムを投げる等の特別なアクション（Projectiles）を行う確率を設定します。0%にすると投げません。</li>
+            <li><span
+                    class="setting-name">全画面時は隠す</span><br>チェックを入れると、ゲームなどで全画面表示にした際に、操作の邪魔にならないようマスコットが自動的に隠れます。全画面表示から戻ると再び表示されます。（※一部の全画面アプリには反応しない場合があります）
+            </li>
+            <li><span
+                    class="setting-name">スムージング</span><br>チェックを入れると、高画質なイラストなどが縮小・拡大表示された際の輪郭（フチのジャギジャギ）を滑らかに補正してキレイに表示します。ドット絵キャラクターを使用する場合は、ぼやけないようにチェックを<b>外す</b>ことをおすすめします。
+            </li>
+        </ul>
+    </section>
+
+    <section id="character_addition">
+        <h2>🎨 キャラクター画像の追加方法</h2>
+        <p>ご自身で作成した画像や、フリー素材などを追加して楽しむことができます。キャラクターフォルダ内に、さらにキャラクター名のフォルダを作り、以下のようなルール（プレフィックス_数字.png）で画像ファイル（PNG）を配置してください。
+        </p>
+
+        <ul>
+            <li>
+                <span class="rule-name">歩行（アニメーション） [必須要件]</span><br>
+                wl_0.png, wl_1.png... (左歩き), wr_0.png... (右歩き)
+                <span class="note">※アプリは wl (Walk Left) と wr (Walk Right) を歩行モーションとして自動判別し、画面内を左右に移動させます。少なくとも wl と wr
+                    を1枚ずつ用意してください。</span>
+            </li>
+            <li>
+                <span class="rule-name">任意のモーション（自由追加）</span><br>
+                wait_0.png, jump_0.png... など
+                <span class="note">wl と wr
+                    以外の任意の英字プレフィックスを使って、好きなモーションのアニメーション画像を追加できます。アプリはこれらの任意モーションをランダムに選択して再生します。</span>
+            </li>
+            <li>
+                <span class="rule-name">アイテム投げ（飛行）</span><br>
+                xxx_b_0.png, xxx_b_1.png... (_b_ は飛んでいくアイテム)
+            </li>
+            <li>
+                <span class="rule-name">アイテム着弾</span><br>
+                xxx_bb_0.png, xxx_bb_1.png... (_bb_ は着弾時のエフェクト)
+            </li>
+        </ul>
+    </section>
+
+    <section id="faq">
+        <h2>❓ よくある質問（トラブルシューティング）</h2>
+
+        <div class="faq-item">
+            <div class="question">マスコットが表示されません。</div>
+            <div class="answer">下部の「ステータス」欄に「タスクバー:
+                ???px」と表示されている場合、タスクバーの位置を取得できていません。数秒待つか、アプリを再起動してください。また、キャラクターリストに何も表示されない場合は、指定したフォルダの構成や画像ファイル名が正しいか（.pngであるか）確認してください。
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="question">設定画面を閉じるとマスコットも消えてしまいますか？</div>
+            <div class="answer">（※現在の仕様では）はい。設定画面を閉じるとアプリ全体が終了します。マスコットを表示させ続けたい場合は、設定画面を開いたまま最小化してお使いください。</div>
+        </div>
+
+        <div class="faq-item">
+            <div class="question">macOSで使用できますか？</div>
+            <div class="answer">申し訳ありませんが、本アプリはWindowsのタスクバーに特化しているため、Windows専用となっております。</div>
+        </div>
+    </section>
+
+</body>
+
+</html>

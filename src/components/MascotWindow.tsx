@@ -231,7 +231,8 @@ export const MascotWindow = () => {
                     const startX = mascotCenterX - projHalf;
                     const startY = mascotCenterY - projHalf;
                     const windowLabel = `projectile-${Date.now()}-${Math.floor(Math.random() * 1000)}`;
-                    const projectileUrl = `/?projectile=true&flight=${encodeURIComponent(JSON.stringify(flightPaths))}&impact=${encodeURIComponent(JSON.stringify(impactPaths || []))}&startX=${startX}&startY=${startY}&landY=${taskbarTop}&scale=${scale}&fps=${fps}&smoothing=${smoothing}`;
+                    const throwDir = currentPrefix.toLowerCase().startsWith('wl') ? 'left' : 'right';
+                    const projectileUrl = `/?projectile=true&flight=${encodeURIComponent(JSON.stringify(flightPaths))}&impact=${encodeURIComponent(JSON.stringify(impactPaths || []))}&startX=${startX}&startY=${startY}&landY=${taskbarTop}&scale=${scale}&fps=${fps}&smoothing=${smoothing}&dir=${throwDir}`;
 
                     new WebviewWindow(windowLabel, {
                         url: projectileUrl,
